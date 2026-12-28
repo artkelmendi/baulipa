@@ -32,6 +32,7 @@ import {
   FeaturedCollection,
 } from "./components/CollectionHighlights";
 import { sitePath, routePath } from "./paths";
+import DevartLine from "./DevartLine";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -1127,6 +1128,7 @@ function App({ pageScroller }) {
             Privacy & cookies
           </button>
         </div>
+        <div style={{ paddingBottom: 26, fontSize: 14 }}><DevartLine heart="#2448d8" dot="#2f6fe4" /></div>
       </footer>
 
       <Dialog
